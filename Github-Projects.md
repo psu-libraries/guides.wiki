@@ -2,13 +2,13 @@
 
 ![Workflow diagram](https://github.com/psu-stewardship/guides/raw/master/images/github_projects_workflow.png)
 
-There are two types of cards: tickets and PRs. The ticket card corresponds to the issue in Github, and PR cards are created when a PR is opened. Typically, there is one PR card per ticket card when a pull request is opened to resolve the issue that the ticket card is referencing. However, it some case you might have a PR card without a corresponding ticket card, and vice-versa. There can also be multiple PR cards per ticket card, depending on how many pull requests are opened to resolve a particular issue. Regardless, each type of card will move through the workflow.
+There are two types of cards: tickets and PRs. The ticket card corresponds to the issue in Github, and PR cards are created when a PR is opened. Typically, there is one PR card per ticket card when a pull request is opened to resolve the issue that the ticket card is referencing. However, in some cases, you might have a PR card without a corresponding ticket card, and vice-versa. There can also be multiple PR cards per ticket card, depending on how many pull requests are opened to resolve a particular issue. Regardless, each type of card will move through the workflow.
 
-Tickets start off in _Backlog_, are pointed, and make their way to the _Ready_ column. From there, they go to _In Progress_ when we're actively working on them. Tickets can be assigned to multiple people or get passed around as needed. Once there is a pull request, the PR card should appear in the _PR_ column. When it's merged, it should automatically go into _Review_.
+Ticket cards start off in _Backlog_, are pointed, and make their way to the _Ready_ column. From there, they go to _In Progress_ when we're actively working on them. Cards can be assigned to multiple people or get passed around as needed. Once there is a pull request, the PR card should appear in the _PR_ column. When it's merged, it should automatically go into _Review_.
 
-Once the pull request is merged and the PR card is in the _PR_ column, the developer will need to move any corresponding ticket cards into _Review_. It may take multiple pull requests until a ticket is ready for review. When everything is ready for review, the _Review_ column should have all the ticket and PR cards. As tickets are reviewed, usually during the retro, they are moved to the _Done_ column along with any corresponding PR cards.
+Once the pull request is merged and the PR card is in the _Review_ column, the developer will need to move any corresponding ticket cards into _Review_ as well. It may take multiple pull requests until a ticket is ready for review. Once everything is finished, the _Review_ column should have all the ticket and PR cards for a given sprint. As each card is reviewed, usually during the retro, both the ticket and PR cards are moved to the _Done_ column.
 
-In some cases, there is a PR card without a ticket card. For example, a one-off fix might not be a Github issue and therefore would not have a ticket card. In that case, the PR card gets reviewed like everything else and is moved the _Done_ column. 
+In cases when there is a PR card without a ticket card, such as a one-off fix that might not be a Github issue, the PR card gets reviewed like everything else.  
 
 # Columns
 
