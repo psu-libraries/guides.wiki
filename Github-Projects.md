@@ -1,5 +1,7 @@
 # Workflow
 
+![Workflow diagram](https://github.com/psu-stewardship/guides/raw/master/images/github_projects_workflow.png)
+
 There are two types of cards: tickets and PRs. The ticket card corresponds to the issue in Github, and PR cards are created when a PR is opened. Typically, there is one PR card per ticket card and they would both move throught the workflow; although they can exist independently of one another and there can be multiple PR cards per ticket card.
 
 Tickets start off in _Backlog_, are pointed, and make their way to the _Ready_ column. From there, they go to _In Progress_ when we're actively working on them. Tickets can be assigned to multiple people or get passed around as needed. Once there is a pull request, the PR card should appear in the _PR_ column. When it's merged, it should automatically go into _Review_.
