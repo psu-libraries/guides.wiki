@@ -1,2 +1,0 @@
-DSRD Style Manual
-
